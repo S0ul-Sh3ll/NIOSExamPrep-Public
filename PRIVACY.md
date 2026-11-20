@@ -53,9 +53,9 @@ The developer stores no data about you, so there is nothing to request or delete
 
 NIOS Exam Prep is made for secondary and senior secondary students. It is not directed at children under 13.
 
-## Not an official NIOS app
+## Not a government app
 
-NIOS Exam Prep is an independent study app. It is not made by, affiliated with or endorsed by the National Institute of Open Schooling. The questions and notes are written for this app.
+NIOS Exam Prep is an independent study app. It is not a government app and does not represent the National Institute of Open Schooling (NIOS), the Ministry of Education or any other government entity. The questions and notes are written for this app. Official NIOS information: [www.nios.ac.in](https://www.nios.ac.in) (more links in the [README](README.md#official-sources)).
 
 ## Changes
 

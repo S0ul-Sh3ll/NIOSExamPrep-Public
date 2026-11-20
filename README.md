@@ -6,6 +6,8 @@
 
 ### Practice questions, chapter-wise notes and mock tests for NIOS Class 10 and 12
 
+**Unofficial study app: not a government app and not affiliated with NIOS.** [Official sources](#official-sources)
+
 44,000+ original questions across 52 subjects, every answer explained. No account, works offline.
 
 ![Android 7.0+](https://img.shields.io/badge/Android-7.0%2B-3ddc84?logo=android&logoColor=white)
@@ -62,9 +64,24 @@ Secondary (Class 10): 21 subjects. Senior Secondary (Class 12): 31 subjects. Eng
 
 No account and no servers: your progress stays on your phone. The app goes online only for ads (Google AdMob). Read the [privacy policy](PRIVACY.md).
 
-## Not an official NIOS app
+## Not a government app
 
-NIOS Exam Prep is an independent study app by S0ulSh3ll. It is not made by, affiliated with or endorsed by the National Institute of Open Schooling. Questions follow the NIOS syllabus and past-paper style but are written for this app, not copied from NIOS books or papers.
+NIOS Exam Prep is an independent study app by S0ulSh3ll. It is **not a government app** and does not represent the National Institute of Open Schooling (NIOS), the Ministry of Education or any other government entity. It is not made by, affiliated with or endorsed by NIOS. Questions and notes follow the NIOS syllabus but are written for this app, not copied from NIOS books or papers. Mock tests are practice only, not official papers.
+
+## Official sources
+
+The syllabus, module marks, pass marks and exam details used in the app come from these official pages. Always check them there:
+
+- [NIOS official website](https://www.nios.ac.in)
+- [Secondary (Class 10): syllabus, sample papers and question paper design](https://www.nios.ac.in/student-information-section/syllabus-sample-question-paper(secondary).aspx)
+- [Senior Secondary (Class 12): syllabus, sample papers and question paper design](https://www.nios.ac.in/student-information-section/syllabus-sample-question-paper(sr-secondary).aspx)
+- [Secondary study material](https://www.nios.ac.in/online-course-material/secondary-courses.aspx)
+- [Senior Secondary study material](https://www.nios.ac.in/online-course-material/sr-secondary-courses.aspx)
+- [Evaluation and pass criteria](https://www.nios.ac.in/student-information-section/evaluation.aspx)
+- [Previous years' question papers](https://www.nios.ac.in/student-information-section/question-paper-of-previous-year-examination-academic.aspx)
+- [Ministry of Education, Government of India](https://www.education.gov.in)
+
+The same links are inside the app, on the Home screen and in Settings.
 
 ## Feedback and corrections
 
