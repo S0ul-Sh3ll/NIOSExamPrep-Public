@@ -1,6 +1,6 @@
 # NIOS Exam Prep — Privacy Policy
 
-**Effective date:** 18 November 2026
+**Effective date:** 18 December 2026
 **App:** NIOS Exam Prep (Android package `com.s0ulsh3ll.niosexamprep`)
 **Developer:** Rishabh Dahiya (S0ulSh3ll)
 **Contact:** rishabhdahiya.work@gmail.com, or [open an issue on GitHub](https://github.com/S0ul-Sh3ll/NIOSExamPrep-Public/issues)
@@ -27,7 +27,7 @@ The questions, notes and mock tests work without internet. The app connects to t
 
 ### Ads
 
-NIOS Exam Prep shows a banner ad from Google AdMob at the top of most screens. To serve and measure ads, Google may collect:
+NIOS Exam Prep shows ads from Google AdMob: a banner at the top of most screens, and a full-screen ad (at most one a minute) when you finish a practice set or mock test, before its results, and when you open a chapter's notes. To serve and measure ads, Google may collect:
 - device identifiers (such as the advertising ID),
 - IP address and approximate location derived from it,
 - information about ad interactions and the app.
